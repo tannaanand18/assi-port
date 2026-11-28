@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "clean-css": "^5.3.3",
+    "gray-matter": "^2.0.1",
+    "image-size": "^2.0.2",
+    "marked": "^18.0.5",
+    "marked-katex-extension": "^5.1.10"
+  },
+  "name": "ashwin-sagar-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Ashwin Sagar — Graphic Designer & Motion Graphics Artist",
+  "main": "index.js",
+  "scripts": {
+    "build": "node js/blog_engine.js && node js/build_gallery.js && node js/project_engine.js && node js/compile_index.js && node js/minify.js && node js/sitemap_engine.js && node --env-file-if-exists=.env js/sandbox_engine.js",
+    "git-build": "node js/blog_engine.js && node js/build_gallery.js && node js/project_engine.js && node js/compile_index.js && node --env-file-if-exists=.env js/sandbox_engine.js",
+    "stamp": "node js/stamp_css.js && node js/minify.js && node js/sitemap_engine.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tannaanand18/assi-port.git"
+  },
+  "keywords": [],
+  "author": "Ashwin Sagar",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tannaanand18/assi-port/issues"
+  },
+  "homepage": "https://github.com/tannaanand18/assi-port#readme"
+}

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AS | Longing</title>
+
+    <link
+      rel="preload"
+      href="/assets/logo.svg"
+      as="image"
+      type="image/svg+xml"
+    />
+    <link
+      rel="preload"
+      href="/fonts/Outfit/Outfit-VariableFont_wght.woff2"
+      crossorigin="anonymous"
+      as="font"
+      type="font/woff2"
+    />
+
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="33x33" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link
+      rel="stylesheet"
+      href="/css/sandbox.css?v=1795886224123"
+      id="main-theme-sheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="/index.html" class="logo-link" aria-label="Ashwin Sagar Home">
+          <div class="logo-item" data-src="/assets/logo.svg"></div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/gallery.html" class="nav-item">Gallery</a></li>
+          <li><a href="/projects.html" class="nav-item">Projects</a></li>
+          <li><a href="/blog.html" class="nav-item">Blog</a></li>
+          <li><a href="/contact.html" class="nav-item">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="blog-content">
+      <div class="blog-header">
+        <button
+          class="blog-heading sandbox-link"
+          id="sandbox-pw-link"
+        >
+          Longing
+        </button>
+        <span class="blog-creation-time">November 14, 2026</span>
+
+       <div id="sandbox-popover" popover class="sandbox-popover-box">
+          <input
+            type="password"
+            id="sandbox-pw-input"
+            class="sandbox-popover-input"
+            placeholder=""
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </div>
+      </div>
+
+      <div class="blog-body">
+        
+      <div id="sandbox-content" data-payload='{"ciphertext":"56d6ea617fb504e48b031bfb2c4c24a095c013cb249f80273aa1337c5c8a017f1af68342bf6723d111b176b5ce36af3975566c080859a2ad945463a20a577ee623fc6bcc8c412c06f98ceed3bfea23465b0613f86800f0012decee3b0273f709e903a6a35a9b863e8b531424671faa7afbb67876dc9612d026dcd7eede2ae14930729c1a60b70728197a5b73d47c5f25aad76c74d9c1c9bf172525122f53c6902ddb26e2987588072ae860749f17ad1af71f5b4eeb4ae29991b2d6404030afe30822d217192c0c3e38ffc49071df5f7e463295ba280feec86920587e69f172877565d4d0be2eec23f56a5ab682bdd05cbffd0c5df49d0d966e8645a5899d271c79344d24878797e51b1b19ead042135f96924461679019d7c69192a1c2d93491b689e8172e8769f36571d3c40b87f706d443a0cb7dd1253c876da5662a2979b70fb480fb9241cc675cd19da66dc7dceebbc71a584791f62c153e8213a8047939e96f4bcad5e165e7b31df9553321ea5b6303cc3aa8c031931553278265762a8d01230918f2201b64e0e0a43c7191193e99349b6ade8dbbef5d33d802bfda0b4919d157be93c23137b00784b6a169b77c6b2ed4f71081e4dd15922fa12f0fd64f0927a7f580443cd64a645aa251b2543e5653a1d355e961b492efc1c090bceaa2e0c934206b346b54e8595e7ff7a3eebff61ebc971949c2bc9686fd7efcb458c1a02a1e129d7c68324229d39d522df8c6fbfbd2ac51366df642c5fd4cfb00219621f2609130d0a680260765abc3beafc5ec55ae26b6d067bae5262fcabbfe0dab05f2f224a7b6828b2440bd6ab01b7f323f51c2a11ab957c793e00cf475e99413f0a1931d0f821dfdbda7608808d5947c255ee0e8cf546cde734e95a42518de61a4682645ccbb9f9cf8886060651f0ed0b6737b83940f274fd11ac52071fe731e19e49693dd58485740ca1e56a59af6ee687886b75d727e2e8e127af23c36a2da1a98e50985e43548cd49444b490cd58b37b77e122be6bcc38e211d7dbdfdb303f2db78d8bac0ce0515bf96715e2baa061a8bf03238e52e30835a47389d6b54342b560d3aa37ff65b1c2f581807e1f6e3566517cec77c2684f50689283130ca219735e215f61e2b2e14835a560b7a82320f4737832da7b6bdeda41606ab8a54d2e3ce2417fa74ce35eda802d17d63cb5dc537a01cf26db1fb9ba6fb46f30b12a0935b06c6b497478505de08acd03b720b07dd415db04c36c1c55e2d672f1ec6e052dc4880390f9dba6e950f712dc99fbe4619bbd961ec153d34580522f7d1e0f8f7f7b7bb646029a2b8c52782af0bbe634be06b23c5c265e274906dc75f69e24de1378810ca8543e01dc326e971dcd6798314e08fa680bc44402b70170f3d547319184a336cda0740549dea59feff3404e0d85b6f9d18c06d2ed229cb06c3f94dcf547298ce1482eabd2ba8e593d09f87e00d9371d14ce510c65613c1534fb78f013fdb0d6dc59364c9c44753983a4ee7fa69981acb9cc1975c2dffc4c2255cec2b51393262301cf6b31055c6158d2446a2a67ccdcd3a2fc52c66790e612b192c77518f435e288f192c925a4378822523cd8b0c583083a5248d331e92c13375138d635c6813f1b1f7b47fd228f5","iv":"56341c7ff426df2fa6453921","tag":"619f972adf1107fb7aa9b3936a7cf118"}'>
+        <p class="scrambled-text">+pkWBYK^bGjC}OA,w%zrir#SBRC6U]k[ o$u=OC{z0x}-F=/RHx.p>Pt y!Y3^;lqeZ<=LAZ 5h{t6Vn~ZBl@;HB y1Sa;:W4mWEvL.EuotgEC>W V+btJO%wtdRf7;7,WB{-T5%,JhyMs(; L2nse9S 0hb_2hg W{+L0X8?)ALJmq9MBm+$tZj :0Fk9yk (;oa]uH 5{bCdpo Dchd_8& !&3Lt1aqF;M$>Ei3+Sm}sOa uzO8P+U ka6X*;6 ]m%v_lV s;(E?Yw -$wsFkR P18tSJTeb~?_%J! :$kNm80UFQg+qwD !H?&g0H 025,%(1 W%Ki&>; w^+PIF+,1&[SZ:r >zpHA^J t^(b6{#X_AkXqt;!4EXXd}u9n1T>iK>KBmm)j(:vE.1l89- {Ja;NI{ b_P,_?g -l[wSPy kp9q7(9I<?;Bsn- iCsc4a} tU2>0#i SqT|)5N FEATN<!j[@<~n#IwL-nOL;S V[?47Xl0^6J]NWK v&Cf*jX F,L6_dd 6ZmleJF OSWpQWf jb1Rne.xTw1|VcI -zMRN3q -x^?r&K 3gT22,!ww%K6E,T ^MfpL*t ^A:8Cvx US!T1YR#r>U*RwynP3hQF@& $o5x2ch H-+=QFf *YM/aN}%tr/R%8= i%8)+5B 7bH^RaYh;RYkQVf b<:Ffr( En-uP,8*GCH_Nog~|^=[0IL 3?n8pOo Y@YFmt) eA-F]|. x>0$m!PBf2^hdKE i{Pqt,E 1Jy_nid7rhiwh70C1o^$/HY>oIB8RT!6nJEIq-J ZGsJ>4K -~/)K;f KF<.nN?-%{R-0g|FM>qx_|R SM4Ni5^ SAU>9Z2 E(>IQ&; bL^yUiH &!vA0@n mi{![Kg1dpqH#3$ niwpck/ sokfjz6V2=QGGl]mJ66-FQ&L:~_F|!_[fq?$d{0 yFezN9# vv=V:re o6vk)+Uy_ny?)3r{BNJGr(-TTX-17jIO*i8(uOT6^CLoJR) 5Xa$B63wH[jCa=~dA-)PY)PjF,Amtod$Z%jB)^= m$h<P9RK7C=r+@2 xwA4,lH tqC]d*p *sjVEIC *2GbQw:+m@WEKm3 4-1u]+c yMWlc_VxKc2)APlbM9+Eh}E anwY>cq Gl0U<0<=hW(.</p>
+      </div>
+        <hr />
+      </div>
+    </div>
+
+    <div class="back-link">
+      <a href="/sandbox.html" class="back-link-anchor">
+        <span class="back-link-icon"></span>
+        <span class="back-link-text">Back to Sandbox</span>
+      </a>
+    </div>
+
+        <footer class="site-footer">
+      <div class="footer-content">
+        <h1 class="footer-h1">Ashwin Sagar</h1>
+        <p class="footer-p">
+          Graphic Designer &amp; Motion Graphics Artist from Patan, Gujarat,
+          currently based in Ahmedabad. Passionate about visual communication,
+          social media creatives, and promotional design. Reach out at
+          Sagarashwin3362@gmail.com or +91 7016080843.
+        </p>
+
+        <div class="footer-socials">
+          <a href="mailto:Sagarashwin3362@gmail.com" class="social-link" aria-label="Email">
+            <img src="/assets/icons/socials/email.svg" class="social-icon" alt="Email" />
+          </a>
+          <a href="https://wa.me/917016080843" class="social-link" target="_blank" aria-label="WhatsApp">
+            <img src="/assets/icons/socials/whatsapp.svg" class="social-icon" alt="WhatsApp" />
+          </a>
+          <a href="tel:+917016080843" class="social-link" aria-label="Phone">
+            <img src="/assets/icons/socials/phone.svg" class="social-icon" alt="Phone" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/nav_menu.js"></script>
+    <script src="/js/load_icons.js"></script>
+    <script src="/js/sandbox_popover.js"></script>
+    <script src="/js/sandbox_auth.js"></script>
+
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+      onload="renderMath()"
+    ></script>
+
+    <script>
+      function renderMath() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false },
+          ],
+          throwOnError: false,
+        });
+      }
+    </script>
+  </body>
+</html>
